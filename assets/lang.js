@@ -1,0 +1,1 @@
+const lang=localStorage.getItem('wf-lang')||'ko';document.documentElement.lang=lang;document.querySelector('#language').addEventListener('click',()=>{const next=document.documentElement.lang==='ko'?'en':'ko';document.documentElement.lang=next;localStorage.setItem('wf-lang',next)});
